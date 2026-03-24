@@ -104,7 +104,7 @@ sales-dashboard/
 
 ## 👤 Author
 
-**Jibran Shahid** — MS Data Science · University of Central Punjab
+**Jibran Shahid**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=flat)](https://jb00911.github.io/jibranshahid.github.io)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail)](mailto:jibranshahid01000101@gmail.com)
